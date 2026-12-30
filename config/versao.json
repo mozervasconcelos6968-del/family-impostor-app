@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.10/FAMILY-IMPOSTOR-1.10.apk",
-  "novidades": "Correção da tela inicial: menu completo de volta, com personagem, cards, cor, mapa, modo, acessório e online. Sem votação: só o impostor escolhe Víbora ou Metamorfo."
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.11/FAMILY-IMPOSTOR-1.11.apk",
+  "novidades": "Dois personagens novos: Menino 7 e Menina 8, jogáveis igual aos outros, com cor da roupa e acessórios. Cards em duas fileiras. Eduardo continua NPC protegido."
 }
