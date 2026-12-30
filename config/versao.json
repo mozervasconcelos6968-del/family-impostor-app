@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.8/FAMILY-IMPOSTOR-1.8.apk",
-  "novidades": "Online mais leve: bonecos deslizam sem travar, menos dados na rede e tela adaptada pra celular fraco."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.9/FAMILY-IMPOSTOR-1.9.apk",
+  "novidades": "Sem votação antes da partida: apertou JOGAR, sorteia e começa. Só o impostor escolhe em segredo: Víbora ou Metamorfo."
 }
