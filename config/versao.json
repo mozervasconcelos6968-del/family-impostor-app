@@ -1,1 +1,6 @@
-{"versionCode": 7, "versionName": "1.6", "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.6/FAMILY-IMPOSTOR-1.6.apk", "novidades": "Mapa novo Minha Casa igual à planta da casa, quarto com cama e cachorro caramelo no quintal com a missão Dar água pro cachorro."}
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.7/FAMILY-IMPOSTOR-1.7.apk",
+  "novidades": "Votação antes da partida e impostor escolhe em segredo ser Víbora ou Metamorfo. Metamorfo escolhe nos cards em quem se transformar."
+}
