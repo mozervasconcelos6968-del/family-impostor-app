@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.7/FAMILY-IMPOSTOR-1.7.apk",
-  "novidades": "Votação antes da partida e impostor escolhe em segredo ser Víbora ou Metamorfo. Metamorfo escolhe nos cards em quem se transformar."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.8/FAMILY-IMPOSTOR-1.8.apk",
+  "novidades": "Online mais leve: bonecos deslizam sem travar, menos dados na rede e tela adaptada pra celular fraco."
 }
