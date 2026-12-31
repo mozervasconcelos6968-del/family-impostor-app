@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.23",
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.23/FAMILY-IMPOSTOR-1.23.apk",
-  "novidades": "Segurar na missao nao abre mais copiar/colar: segurar so cumpre a missao, sem popup nem lupa."
+  "versionCode": 25,
+  "versionName": "1.24",
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.24/FAMILY-IMPOSTOR-1.24.apk",
+  "novidades": "Atualizacao automatica: baixa sozinho com barrinha e abre a instalacao por cima, sem apagar dados. E so confirmar no Android."
 }
