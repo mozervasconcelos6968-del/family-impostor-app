@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.22/FAMILY-IMPOSTOR-1.22.apk",
-  "novidades": "Laila corrigida andando pra frente; abertura sem PULAR, carrega ate 100% com a musica e entra. Nivia 9 no jogo."
+  "versionCode": 24,
+  "versionName": "1.23",
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/family-impostor-app/releases/download/v1.23/FAMILY-IMPOSTOR-1.23.apk",
+  "novidades": "Segurar na missao nao abre mais copiar/colar: segurar so cumpre a missao, sem popup nem lupa."
 }
